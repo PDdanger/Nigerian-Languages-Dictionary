@@ -5,7 +5,7 @@ igbo = {
     'food': 'Nri',
     'house': 'Ulo',
     'school': 'Ulo akwukwo',
-    'book': '    Akwukwo',
+    'book': 'Akwukwo',
     'friend': 'Enyi',
     'family': 'Ezinulo',
     'mother': 'Nne',
