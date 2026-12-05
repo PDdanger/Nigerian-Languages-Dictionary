@@ -7,7 +7,9 @@ A Python program that translates 20 English words into Hausa, Yoruba, Igbo, Bero
 1. Install Python 3.
 2. Open a terminal inside this project folder.
 3. Run `python main.py`.
-4. Select a language (1–5), then enter an English word.
+4. Choose one of the five languages, enter an English word, and select **Translate**.
+
+The translator opens a Tkinter window titled **NAIJA TRANSLATION**. Languages without a verified translation for a word display a notice instead of a blank result.
 
 ## English words
 1. Hello
